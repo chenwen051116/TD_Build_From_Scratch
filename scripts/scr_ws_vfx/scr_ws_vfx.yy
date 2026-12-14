@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_vfx",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_vfx",
+  "parent":{
+    "name":"02_Visual_Effects",
+    "path":"folders/Lessons/02_Visual_Effects.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

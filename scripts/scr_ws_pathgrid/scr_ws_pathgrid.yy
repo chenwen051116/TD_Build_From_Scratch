@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_pathgrid",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_pathgrid",
+  "parent":{
+    "name":"08_Rocks_And_PathGrid",
+    "path":"folders/Lessons/08_Rocks_And_PathGrid.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

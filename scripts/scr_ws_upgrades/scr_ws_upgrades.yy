@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_upgrades",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_upgrades",
+  "parent":{
+    "name":"11_Upgrades_Sell_And_Walls",
+    "path":"folders/Lessons/11_Upgrades_Sell_And_Walls.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

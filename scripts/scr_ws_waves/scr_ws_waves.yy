@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_waves",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_waves",
+  "parent":{
+    "name":"10_Waves_And_Runners",
+    "path":"folders/Lessons/10_Waves_And_Runners.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

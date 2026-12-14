@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_ui",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_ui",
+  "parent":{
+    "name":"00_UI_Ready",
+    "path":"folders/Lessons/00_UI_Ready.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

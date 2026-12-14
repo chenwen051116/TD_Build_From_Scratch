@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_config",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_config",
+  "parent":{
+    "name":"01_Config_And_Time",
+    "path":"folders/Lessons/01_Config_And_Time.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

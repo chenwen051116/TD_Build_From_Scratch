@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_laser",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_laser",
+  "parent":{
+    "name":"14_Orbital_Laser_And_Boss",
+    "path":"folders/Lessons/14_Orbital_Laser_And_Boss.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}

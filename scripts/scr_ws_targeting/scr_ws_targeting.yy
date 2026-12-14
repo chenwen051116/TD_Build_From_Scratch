@@ -1,0 +1,13 @@
+{
+  "$GMScript":"v1",
+  "%Name":"scr_ws_targeting",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"scr_ws_targeting",
+  "parent":{
+    "name":"05_Combat_And_Dummies",
+    "path":"folders/Lessons/05_Combat_And_Dummies.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
